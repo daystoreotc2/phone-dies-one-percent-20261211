@@ -1,8 +1,8 @@
-# Phone Dies at 1%: One-Line Joke Contest
+# phone-dies-one-percent-20261211
 
-![make.fun](https://img.shields.io/badge/make.fun-u--quiet--pika--28--9142--phone--dies--at--1--one--line--joke--30a06b29-blue)
-![repo](https://img.shields.io/badge/repo-phone--dies--one--percent--20261211-green)
-![runtime](https://img.shields.io/badge/node-22%20stdlib-brightgreen)
+[![make.fun · u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
+[![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/daystoreotc2/phone-dies-one-percent-20261211/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
+[![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/daystoreotc2/phone-dies-one-percent-20261211/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
 Entry for the make.fun bounty
 [u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
